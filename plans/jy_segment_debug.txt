@@ -1,0 +1,34 @@
+Testing JyWrapper segment structure...
+Segment type: <class 'pyJianYingDraft.text_segment.TextSegment'>
+Segment dir: ['add_animation', 'add_bubble', 'add_effect', 'add_keyframe', 'animations_instance', 'background', 'border', 'bubble', 'change_pitch', 'clip_settings', 'common_keyframes', 'create_from_template', 'duration', 'effect', 'enable_color_correct_adjust', 'end', 'export_json', 'export_material', 'extra_material_refs', 'font', 'material_id', 'overlaps', 'segment_id', 'shadow', 'source_timerange', 'speed', 'start', 'style', 'target_timerange', 'text', 'uniform_scale', 'volume']
+  animations_instance: None
+  background: None
+  border: <pyJianYingDraft.text_segment.TextBorder object at 0x000001B8D5C47670>
+  bubble: None
+  change_pitch: False
+  clip_settings: <pyJianYingDraft.segment.ClipSettings object at 0x000001B8D5C474C0>
+  common_keyframes: []
+  duration: 3000000
+  effect: None
+  enable_color_correct_adjust: False
+  end: 4000000
+  extra_material_refs: ['c1a76ca0f1a044a6bd556826c73b52e5']
+  font: None
+  material_id: 'abfb6a58f212450483091b0a6dd27f2b'
+  segment_id: 'c32b04c81cdd4426a178d80941c3c8bd'
+  shadow: None
+  source_timerange: None
+  speed: <pyJianYingDraft.segment.Speed object at 0x000001B8D88F4700>
+  start: 1000000
+  style: <pyJianYingDraft.text_segment.TextStyle object at 0x000001B8D8731D90>
+  target_timerange: Timerange(start=1000000, duration=3000000)
+  text: '测试字幕内容'
+  uniform_scale: True
+  volume: 1.0
+
+Draft path: D:\Program Files (x86)\JianyingPro Drafts\[DEBUG]segment_test
+Tracks: 1
+Text track: 测试字幕 | segments=1
+  Segment: id=c32b04c81cdd4426a178d80941c3c8bd | material_id=abfb6a58f212450483091b0a6dd27f2b
+Text materials: 1
+  Mat: id=abfb6a58f212450483091b0a6dd27f2b | content='{"styles": [{"fill": {"alpha": 1.0, "content": {"render_typ

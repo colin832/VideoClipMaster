@@ -1,0 +1,32 @@
+Drafts root exists: True
+Items in drafts root: 25
+  [DIR] .cloud_cache_2436947625918349 | meta=False content=False
+  [DIR] .cloud_cache_3671975029125299 | meta=False content=False
+  [DIR] .recycle_bin | meta=False content=False
+  [DIR] 3月31日 | meta=True content=True
+  [DIR] 4月10日 | meta=True content=True
+  [DIR] 4月12日 | meta=True content=True
+  [DIR] 4月12日 (1) | meta=True content=True
+  [DIR] 4月5日 | meta=True content=True
+  [DIR] Audio_Test_Project | meta=True content=False
+  [DIR] YLmuban | meta=True content=True
+  [DIR] [POC测试]字幕克隆验证_0412_1829 | meta=True content=True
+  [DIR] [POC验证]字幕克隆v3_0412_1836 | meta=True content=True
+  [DIR] [POC验证]字幕替换v5_0412_1845 | meta=True content=True
+  [DIR] [POC验证]富文本字幕_0412_1833 | meta=True content=True
+  [DIR] [途星]验收测试-周佳-V2 | meta=True content=True
+  [DIR] _jy_shadow_assets | meta=False content=False
+  [DIR] _口播_20260411_1900 | meta=True content=True
+  [DIR] _口播_20260411_1901 | meta=True content=True
+  [DIR] _燕律剪辑测试_20260411_1905 | meta=True content=True
+  [DIR] _�ڲ���֤����_20260411_1904 | meta=True content=True
+
+POC drafts found:
+  [POC测试]字幕克隆验证_0412_1829
+    Contents: ['.backup', 'draft_content.json', 'draft_meta_info.json', 'draft_settings']
+  [POC验证]字幕克隆v3_0412_1836
+    Contents: ['.backup', '.locked', 'adjust_mask', 'attachment_pc_common.json', 'common_attachment', 'crypto_key_store.dat', 'crypto_key_store.dat.bak', 'draft.extra', 'draft_agency_config.json', 'draft_biz_config.json']
+  [POC验证]字幕替换v5_0412_1845
+    Contents: ['.backup', 'adjust_mask', 'ai_material', 'attachment_editing.json', 'attachment_pc_common.json', 'common_attachment', 'cover.jpg', 'crypto_key_store.dat', 'crypto_key_store.dat.bak', 'd912c01e078fc70f0e7aa3bcc927832a_92400000-sdr709.jpg']
+  [POC验证]富文本字幕_0412_1833
+    Contents: ['.backup', 'draft_content.json', 'draft_meta_info.json', 'draft_settings', 'README_验证说明.txt']

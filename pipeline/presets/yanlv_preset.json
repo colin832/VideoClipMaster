@@ -1,0 +1,30 @@
+{
+  "name": "燕律_生成式预设",
+  "global_settings": {
+    "base_font": "System",
+    "base_color": "#FFFFFF",
+    "font_size": 15,
+    "stroke_width": 2,
+    "stroke_color": "#000000"
+  },
+  "keyword_styles": {
+    "律师": { "color": "#ffde00" },
+    "起诉": { "color": "#ab2c3b" },
+    "赔偿": { "color": "#ffde00" },
+    "法条": { "color": "#a74f59" }
+  },
+  "assets": {
+    "bgm": "data/assets/yanlv/样片.mp4",
+    "main_video": "data/assets/yanlv/待剪辑1.mov"
+  },
+  "asset_triggers": {
+    "律师": { "type": "sticker", "path": "stickers/law_badge.png", "duration": 3.0, "scale": 0.5 },
+    "起诉": { "type": "broll", "path": "broll/courtroom.mp4", "duration": 5.0 },
+    "赔偿": { "type": "sticker", "path": "stickers/money_bag.png", "duration": 2.5 }
+  },
+  "sfx_triggers": {
+    "重点": "sfx/highlight_ping.mp3",
+    "竟然": "sfx/surprise_wow.mp3",
+    "但是": "sfx/transition_whoosh.mp3"
+  }
+}

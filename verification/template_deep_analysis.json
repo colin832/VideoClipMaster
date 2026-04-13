@@ -1,0 +1,35 @@
+{
+  "materials_keys": [
+    "audio_fades",
+    "material_colors",
+    "sound_channel_mappings",
+    "material_animations",
+    "shapes",
+    "speeds",
+    "stickers",
+    "placeholder_infos",
+    "hsl",
+    "drafts",
+    "vocal_separations",
+    "effects",
+    "videos",
+    "video_effects",
+    "audios",
+    "canvases",
+    "loudnesses",
+    "beats",
+    "texts"
+  ],
+  "config_keys": [
+    "adjust_max_index",
+    "combination_max_index",
+    "subtitle_taskinfo",
+    "zoom_info_params",
+    "subtitle_sync",
+    "original_sound_last_index"
+  ],
+  "extra_keys": [
+    "subtitle_fragment_info_list"
+  ],
+  "keyframes_count": 0
+}

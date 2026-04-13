@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>燕律模板分析报告 - VideoClipMaster</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; 
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: #fff;
+            padding: 20px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        
+        h1 { 
+            text-align: center; 
+            color: #ffde00; 
+            margin: 30px 0;
+            font-size: 2em;
+            text-shadow: 0 0 20px rgba(255,222,0,0.5);
+        }
+        h2 {
+            color: #ffde00;
+            border-left: 4px solid #ffde00;
+            padding-left: 15px;
+            margin: 25px 0 15px;
+            font-size: 1.3em;
+        }
+        
+        .card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-left: 10px;
+        }
+        .status-success { background: #00c853; color: #000; }
+        .status-warning { background: #ffde00; color: #000; }
+        
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .color-item {
+            background: rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+        }
+        .color-swatch {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 10px;
+            border: 3px solid rgba(255,255,255,0.2);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .color-value {
+            font-family: 'Consolas', monospace;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+        .color-label {
+            font-size: 0.85em;
+            color: #888;
+            margin-top: 5px;
+        }
+        
+        .style-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .style-table th, .style-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .style-table th {
+            color: #ffde00;
+            font-weight: 500;
+        }
+        .style-table tr:hover {
+            background: rgba(255,255,255,0.05);
+        }
+        
+        .stat-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .stat-item {
+            flex: 1;
+            min-width: 120px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #ffde00;
+        }
+        .stat-label {
+            color: #888;
+            font-size: 0.85em;
+            margin-top: 5px;
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+            margin-top: 20px;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #ffde00, #ab2c3b);
+        }
+        .timeline-item {
+            position: relative;
+            padding: 15px 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -25px;
+            top: 20px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ffde00;
+            box-shadow: 0 0 10px #ffde00;
+        }
+        .timeline-time {
+            color: #888;
+            font-size: 0.8em;
+        }
+        .timeline-title {
+            color: #fff;
+            font-weight: 500;
+            margin: 5px 0;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(255,222,0,0.2), rgba(171,44,59,0.2));
+            border: 1px solid #ffde00;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .highlight-box h3 {
+            color: #ffde00;
+            margin-bottom: 10px;
+        }
+        
+        .preview-area {
+            background: #000;
+            border-radius: 12px;
+            aspect-ratio: 9/16;
+            max-width: 270px;
+            margin: 20px auto;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+        .preview-subtitle {
+            position: absolute;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0,0,0,0.7);
+            padding: 8px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+        .preview-subtitle.highlight {
+            color: #ffde00;
+            text-shadow: 0 0 10px #ffde00;
+        }
+        .preview-label {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #fff;
+            font-size: 12px;
+            opacity: 0.6;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 燕律模板分析报告</h1>
+        <p style="text-align:center;color:#888;margin-bottom:30px;">VideoClipMaster AI 模板解析结果</p>
+        
+        <!-- 模板概览 -->
+        <div class="card">
+            <h2>📋 模板概览</h2>
+            <div class="stat-row">
+                <div class="stat-item">
+                    <div class="stat-value">9:16</div>
+                    <div class="stat-label">视频比例</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">1080×1920</div>
+                    <div class="stat-label">分辨率</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">20</div>
+                    <div class="stat-label">轨道总数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">74</div>
+                    <div class="stat-label">动画效果</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 轨道结构 -->
+        <div class="card">
+            <h2>🎞️ 轨道结构</h2>
+            <table class="style-table">
+                <thead>
+                    <tr>
+                        <th>轨道类型</th>
+                        <th>数量</th>
+                        <th>说明</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>📹 视频轨道</td>
+                        <td>3</td>
+                        <td>主视频片段</td>
+                    </tr>
+                    <tr>
+                        <td>📝 文字轨道</td>
+                        <td>5</td>
+                        <td>字幕 + 标题 + 装饰文字</td>
+                    </tr>
+                    <tr>
+                        <td>🎭 贴纸轨道</td>
+                        <td>7</td>
+                        <td>装饰元素 + 动效</td>
+                    </tr>
+                    <tr>
+                        <td>🎵 音频轨道</td>
+                        <td>5</td>
+                        <td>背景音乐 + 配音</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- 字幕样式 -->
+        <div class="card">
+            <h2>✏️ 字幕样式定义</h2>
+            <div class="stat-row">
+                <div class="stat-item">
+                    <div class="stat-value">49</div>
+                    <div class="stat-label">文字样式总数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">18</div>
+                    <div class="stat-label">颜色定义数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">8</div>
+                    <div class="stat-label">形状元素</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 颜色定义 -->
+        <div class="card">
+            <h2>🎨 核心颜色定义</h2>
+            <div class="color-grid">
+                <div class="color-item">
+                    <div class="color-swatch" style="background:#FFFFFF;"></div>
+                    <div class="color-value">#FFFFFF</div>
+                    <div class="color-label">正文字幕</div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background:#ffde00;"></div>
+                    <div class="color-value">#ffde00</div>
+                    <div class="color-label">高亮强调</div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background:#000000;"></div>
+                    <div class="color-value">#000000</div>
+                    <div class="color-label">深色装饰</div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background:#ffffff;"></div>
+                    <div class="color-value">#ffffff</div>
+                    <div class="color-label">辅助白色</div>
+                </div>
+            </div>
+            
+            <div class="highlight-box">
+                <h3>✅ 符合燕律剪辑规范</h3>
+                <p>• 黄色高亮 #ffde00 用于关键词强调 <span class="status-badge status-success">合规</span></p>
+                <p>• 白色正文字幕 #FFFFFF 确保可读性 <span class="status-badge status-success">合规</span></p>
+                <p>• 对比度充足，适配竖屏观看</p>
+            </div>
+        </div>
+        
+        <!-- 字号规范 -->
+        <div class="card">
+            <h2>📏 字号大小规范</h2>
+            <table class="style-table">
+                <thead>
+                    <tr>
+                        <th>字号</th>
+                        <th>像素值</th>
+                        <th>用途</th>
+                        <th>样式</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>大</strong></td>
+                        <td>57.33 px</td>
+                        <td>主标题 / 重点字幕</td>
+                        <td>高亮色 #ffde00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>中</strong></td>
+                        <td>16.76 px</td>
+                        <td>正文字幕</td>
+                        <td>白色 #FFFFFF</td>
+                    </tr>
+                    <tr>
+                        <td><strong>小</strong></td>
+                        <td>8 px</td>
+                        <td>装饰文字 / 角标</td>
+                        <td>白色/黄色</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- 竖屏预览 -->
+        <div class="card">
+            <h2>📱 竖屏预览效果</h2>
+            <div style="display:flex;justify-content:center;gap:30px;flex-wrap:wrap;">
+                <div>
+                    <p style="text-align:center;color:#888;margin:10px 0;">普通字幕</p>
+                    <div class="preview-area">
+                        <div class="preview-label">9:16 竖屏</div>
+                        <div class="preview-subtitle">这是普通字幕内容</div>
+                    </div>
+                </div>
+                <div>
+                    <p style="text-align:center;color:#888;margin:10px 0;">高亮字幕</p>
+                    <div class="preview-area">
+                        <div class="preview-label">9:16 竖屏</div>
+                        <div class="preview-subtitle highlight">这是高亮关键词</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 数据来源 -->
+        <div class="card">
+            <h2>📁 数据来源</h2>
+            <table class="style-table">
+                <tr>
+                    <td>📄 源文件</td>
+                    <td><code style="color:#ffde00;">燕律_工程模板/template.json.bak</code></td>
+                </tr>
+                <tr>
+                    <td>📦 文件大小</td>
+                    <td>1021.2 KB (未加密明文)</td>
+                </tr>
+                <tr>
+                    <td>🔓 加密状态</td>
+                    <td><span class="status-badge status-success">明文可读</span></td>
+                </tr>
+                <tr>
+                    <td>🔑 关键字段</td>
+                    <td>materials.texts, materials.material_colors, canvas_config</td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- 核心参数JSON -->
+        <div class="card">
+            <h2>⚙️ 核心参数 (JSON)</h2>
+            <pre style="background:#000;border-radius:8px;padding:20px;overflow-x:auto;font-family:'Consolas',monospace;font-size:0.85em;color:#0f0;">
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "ratio": "9:16"
+  },
+  "subtitle_styles": {
+    "primary": {
+      "font_size": 57.33,
+      "color": "#ffde00",
+      "usage": "重点字幕/标题"
+    },
+    "secondary": {
+      "font_size": 16.76,
+      "color": "#FFFFFF", 
+      "usage": "正文字幕"
+    },
+    "tertiary": {
+      "font_size": 8,
+      "color": "#FFFFFF",
+      "usage": "装饰/角标"
+    }
+  },
+  "tracks": {
+    "video": 3,
+    "text": 5,
+    "sticker": 7,
+    "audio": 5
+  },
+  "effects": {
+    "animations": 74,
+    "shapes": 8,
+    "colors": 18
+  }
+}</pre>
+        </div>
+        
+        <div class="footer">
+            <p>生成时间: 2026-04-12 | VideoClipMaster AI System</p>
+            <p>分析引擎: Template.json.bak Parser v1.0</p>
+        </div>
+    </div>
+</body>
+</html>

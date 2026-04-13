@@ -1,0 +1,21 @@
+{
+  "name": "途星神韵指挥部",
+  "short_name": "神韵绿洲",
+  "description": "林哥专属数字家庭与影子导演中心",
+  "start_url": "/oasis",
+  "display": "standalone",
+  "background_color": "#050506",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/user_zen_avatar.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/user_zen_avatar.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

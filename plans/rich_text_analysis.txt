@@ -1,0 +1,96 @@
+Total texts: 49
+
+=== Text 1 ===
+  font_color='' | border_color='#000000' w=0.08 | font_size=57.33043478260869
+  content type: <class 'str'>
+  content (raw): '{"text":"诈骗","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[0.866666674613952'
+  JSON keys: ['text', 'styles']
+  text: '诈骗'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+
+=== Text 2 ===
+  font_color='' | border_color='#ffffff' w=0 | font_size=0
+  content type: <class 'str'>
+  content (raw): '{"text":"燕律","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[0,0,0]}}},"font":'
+  JSON keys: ['text', 'styles']
+  text: '燕律'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+
+=== Text 3 ===
+  font_color='' | border_color='#000000' w=0.08 | font_size=16.75942039489746
+  content type: <class 'str'>
+  content (raw): '{"text":"合同陷阱坑主播\\n已有多名老板落网","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,'
+  JSON keys: ['text', 'styles']
+  text: '合同陷阱坑主播\n已有多名老板落网'
+  styles count: 3
+    style[0]: from= | color= | font_size=
+    style[1]: from= | color= | font_size=
+    style[2]: from= | color= | font_size=
+
+=== Text 4 ===
+  font_color='' | border_color='' w=0.08 | font_size=8
+  content type: <class 'str'>
+  content (raw): '{"text":"还想用","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,1,1]}}},"font"'
+  JSON keys: ['text', 'styles']
+  text: '还想用'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+
+=== Text 5 ===
+  font_color='' | border_color='' w=0.08 | font_size=8
+  content type: <class 'str'>
+  content (raw): '{"text":"来坑主播吗","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,1,1]}}},"fon'
+  JSON keys: ['text', 'styles']
+  text: '来坑主播吗'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+
+=== Text 6 ===
+  font_color='' | border_color='' w=0.08 | font_size=8
+  content type: <class 'str'>
+  content (raw): '{"text":"成都警方一出手","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,1,1]}}},"f'
+  JSON keys: ['text', 'styles']
+  text: '成都警方一出手'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+
+=== Text 7 ===
+  font_color='' | border_color='#000000' w=0.08 | font_size=8
+  content type: <class 'str'>
+  content (raw): '{"styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,1,1]}}},"font":{"id":"75049'
+  JSON keys: ['styles', 'text']
+  text: '就有7名老板直接落网'
+  styles count: 3
+    style[0]: from= | color= | font_size=
+    style[1]: from= | color= | font_size=
+    style[2]: from= | color= | font_size=
+
+=== Text 8 ===
+  font_color='' | border_color='' w=0.08 | font_size=8
+  content type: <class 'str'>
+  content (raw): '{"text":"而下一个可能就在","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,1,1]}}},"'
+  JSON keys: ['text', 'styles']
+  text: '而下一个可能就在'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+
+=== Text 9 ===
+  font_color='' | border_color='#000000' w=0.08 | font_size=8
+  content type: <class 'str'>
+  content (raw): '{"text":"你的身边","styles":[{"fill":{"content":{"render_type":"gradient","gradient":{"angle":-90,"color'
+  JSON keys: ['text', 'styles']
+  text: '你的身边'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+
+=== Text 10 ===
+  font_color='' | border_color='' w=0.08 | font_size=8
+  content type: <class 'str'>
+  content (raw): '{"text":"各位老板们","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,1,1]}}},"fon'
+  JSON keys: ['text', 'styles']
+  text: '各位老板们'
+  styles count: 1
+    style[0]: from= | color= | font_size=
+

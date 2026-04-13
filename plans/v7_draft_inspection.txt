@@ -1,0 +1,73 @@
+File exists: True
+Size: 6379 bytes
+JSON 解析: OK
+Top-level keys: ['id', 'version', 'new_version', 'duration', 'color_space', 'config', 'canvas_config', 'tracks', 'materials', 'keyframes', 'platform', 'last_modified_platform', 'path', 'uneven_animation_template_info', 'smart_ads_info', 'function_assistant_info']
+Text materials: 4
+
+Text material 0:
+  alignment: 0
+  caption_template_info: {'resource_id': '', 'path': ''}
+  check_flag: 15
+  combo_info: {}
+  content: '{"text": "用人单位未签劳动合同，可以主张双倍工资赔偿", "styles": [{"fill": {"content": {"render_type": "solid", "solid":
+  current_words: {}
+  font_path: 'C:/Users/56701/AppData/Local/JianyingPro/Apps/10.4.0.13957/Resources/Font/SystemFont/zh-hans.ttf'
+  id: 'c1a98da6178340099ac9cb1d23b1513d'
+  line_spacing: 0.02
+  lyrics_template: {'resource_id': '', 'path': ''}
+  shadow_point: {'x': 0.0, 'y': 0.0}
+  type: 'text'
+  words: {}
+
+Text material 1:
+  alignment: 0
+  caption_template_info: {'resource_id': '', 'path': ''}
+  check_flag: 15
+  combo_info: {}
+  content: '{"text": "一旦被认定为合同诈骗罪，性质就彻底变了", "styles": [{"fill": {"content": {"render_type": "solid", "solid": {
+  current_words: {}
+  font_path: 'C:/Users/56701/AppData/Local/JianyingPro/Apps/10.4.0.13957/Resources/Font/SystemFont/zh-hans.ttf'
+  id: 'e6404527a6c24b51bcba024ad08e5dc0'
+  line_spacing: 0.02
+  lyrics_template: {'resource_id': '', 'path': ''}
+  shadow_point: {'x': 0.0, 'y': 0.0}
+  type: 'text'
+  words: {}
+
+Tracks: 1
+Text track: 主字幕
+  Seg: id=a75cfbc0e07c4e188730 mat=c1a98da6178340099ac9
+  Seg: id=9473d9262ffa419ab4c1 mat=e6404527a6c24b51bcba
+  Seg: id=ed16a4ecc5274ed1812b mat=613b43bf74894fb6ace6
+  Seg: id=a41470f202224f8a8d23 mat=0f8ea746066f4d6a8260
+
+
+=== 模板 text material 格式对比 ===
+Template text material keys: ['border_color', 'border_width', 'caption_template_info', 'combo_info', 'content', 'current_words', 'font_path', 'font_resource_id', 'font_size', 'font_source_platform', 'fonts', 'id', 'initial_scale', 'layer_weight', 'line_spacing', 'lyrics_template', 'shadow_alpha', 'shadow_angle', 'shadow_distance', 'shadow_point', 'shadow_smoothing', 'text_color', 'type', 'words']
+Template text material sample:
+  border_color: '#000000'
+  border_width: 0.08
+  caption_template_info: {'resource_id': '', 'path': ''}
+  combo_info: {}
+  content: '{"text":"诈骗","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[0.86666667461395
+  current_words: {}
+  font_path: 'C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7244518590332801592/1a9c90e
+  font_resource_id: '7244518590332801592'
+  font_size: 57.33043478260869
+  font_source_platform: 1
+  fonts: [{'source_platform': 1, 'path': 'C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/ef
+  id: 'DB480DB5-B6EE-4f2f-AD8D-8E21D88822BC'
+  initial_scale: 1
+  layer_weight: 1
+  line_spacing: 0.02
+  lyrics_template: {'resource_id': '', 'path': ''}
+  shadow_alpha: 0.9
+  shadow_angle: -45
+  shadow_distance: 5
+  shadow_point: {'y': -0.636396103067893, 'x': 0.636396103067893}
+  shadow_smoothing: 0.45
+  text_color: '#FFFFFF'
+  type: 'text'
+  words: {}
+
+V7 text material keys: ['alignment', 'caption_template_info', 'check_flag', 'combo_info', 'content', 'current_words', 'font_path', 'id', 'line_spacing', 'lyrics_template', 'shadow_point', 'type', 'words']

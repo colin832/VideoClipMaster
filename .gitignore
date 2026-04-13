@@ -1,0 +1,50 @@
+# Dependencies
+node_modules
+
+# Build outputs
+.next
+out
+build
+dist
+
+# Cache directories
+.cache
+.npm
+.yarn
+
+# Data and runtime files (may contain sensitive info)
+data/
+video_cache/
+generated_assets/
+tunnel.log
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+
+# Verification/test outputs
+verification/full_pipeline_result.json
+verification/teleai_result.json

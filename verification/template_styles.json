@@ -1,0 +1,161 @@
+{
+  "canvas": {
+    "height": 1920,
+    "ratio": "9:16",
+    "width": 1080
+  },
+  "colors": [
+    {
+      "name": "unnamed",
+      "raw": "{'id': 'C7B05EA0-C386-4597-B138-6DBDD1781CBC'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': 'B3DE06FD-8C0D-4335-9C47-58289831AB57'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '11BF72DC-DF61-400c-AF53-7A8473A009E0'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '563B664E-E688-4659-A4A1-B02E660D04EF'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '6CE1F80C-6413-4dc0-BC7B-5460EB957BDF'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '32C9690D-7385-45f5-8C95-422F92D97A8A'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '5F20BC71-7B76-476b-B640-75188B72B33D'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '86ACB66E-B0C5-4149-9FA3-4D1A196AB6A1'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '865DA5EE-5A23-403f-AACA-4CA8C37A2CD7'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '6E6E254B-F900-48fc-9105-B7E879004436'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '46EDC0A5-1ADF-4b78-91C9-08CF276672A9'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '0456744A-C64D-4ee1-A8C9-A73CDE482B5E'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': 'C78A0B64-17A2-407b-BBC2-5B09244705B6'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '7E6229CF-C872-4deb-BAC5-D7E949C28639'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': 'E4A089DB-E63A-4b60-BF13-A11E844156EE'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '7577DAA5-0C0C-4d8c-9741-9985A3C97F6B'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': '55C365E9-8C96-487e-A8C0-AA0907AFCEC3'}"
+    },
+    {
+      "name": "unnamed",
+      "raw": "{'id': 'DF96D8D8-1A96-4fbd-8BC7-108BEA189218'}"
+    }
+  ],
+  "texts": [
+    {
+      "id": "DB480DB5-B6EE-4f2f-AD8D-8E21D88822BC",
+      "text": "",
+      "font": "unknown",
+      "font_size": 57.33043478260869,
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "948C6643-48D5-41fd-B91F-DA1BE5C8CB29",
+      "text": "",
+      "font": "unknown",
+      "font_size": "unknown",
+      "text_color": "#000000"
+    },
+    {
+      "id": "5A19E86D-F3D1-4ced-96CF-43D6848B2A62",
+      "text": "",
+      "font": "unknown",
+      "font_size": 16.75942039489746,
+      "text_color": "#ffffff"
+    },
+    {
+      "id": "11638CC0-BFEC-4b71-968D-790EE7B3FE92",
+      "text": "",
+      "font": "unknown",
+      "font_size": 8,
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "A812AB55-DD82-44c3-9B3E-871D68728AD2",
+      "text": "",
+      "font": "unknown",
+      "font_size": 8,
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "05F2E6F7-2E96-47d2-B805-074509975766",
+      "text": "",
+      "font": "unknown",
+      "font_size": 8,
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "372A4D43-6AC6-4fcf-9D94-DF34EF0D9F22",
+      "text": "",
+      "font": "unknown",
+      "font_size": 8,
+      "text_color": "#ffde00"
+    },
+    {
+      "id": "93FB1D03-B11D-4115-9FF0-4918F72E2E8E",
+      "text": "",
+      "font": "unknown",
+      "font_size": 8,
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "40EDC6B8-2853-4fcc-9EF2-971874FA593E",
+      "text": "",
+      "font": "unknown",
+      "font_size": 8,
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "6A15B716-E950-4912-AFC1-17832E82F17B",
+      "text": "",
+      "font": "unknown",
+      "font_size": 8,
+      "text_color": "#FFFFFF"
+    }
+  ],
+  "shapes_count": 8,
+  "animations_count": 74,
+  "tracks_summary": {
+    "video": 3,
+    "text": 5,
+    "sticker": 7,
+    "audio": 5
+  }
+}

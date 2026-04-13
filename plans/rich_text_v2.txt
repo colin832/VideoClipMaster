@@ -1,0 +1,157 @@
+Total texts: 49
+[1] text='诈骗'
+    border='#000000' w=0.080 | fs=57.3
+    text_colors: ['#dd0000']
+[2] text='燕律'
+    border='#ffffff' w=0.000 | fs=0.0
+    text_colors: ['#000000']
+[3] text='合同陷阱坑主播
+已有多名老板落网'
+    border='#000000' w=0.080 | fs=16.8
+    text_colors: ['#ffffff', '#ffde00', '#ffde00']
+[4] text='还想用'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[5] text='来坑主播吗'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[6] text='成都警方一出手'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[7] text='就有7名老板直接落网'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffffff', '#ffde00', '#ffffff']
+[8] text='而下一个可能就在'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[9] text='你的身边'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['GRAD([[1, 0.9529411792755127, 0.701960802078247], [1, 0.10196078568696976, 0], [1, 0.886274516582489, 0]]->#000000)']
+[10] text='各位老板们'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[11] text='别再天真的以为'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[12] text='合同纠纷顶多赔钱了事'
+    border='#000000' w=0.080 | fs=15.3
+    text_colors: ['#ffde00', '#ffffff']
+[13] text='一旦你的商业模式'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[14] text='被认定为'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[15] text='设套骗钱'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[16] text='事情的性质可就彻底变了'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[17] text='从民事纠纷'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[18] text='直接升级为'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[19] text='刑事犯罪'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: []
+[20] text='等待你的'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[21] text='可能就是合同诈骗罪的指控'
+    border='#000000' w=0.080 | fs=16.3
+    text_colors: ['#ffffff', '#ffde00', '#ffffff']
+[22] text='看看这张成都警情通报'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[23] text='罗某元、王某义'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffde00']
+[24] text='等7名公司实际控制人'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[25] text='为什么被刑拘'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffffff', '#ffde00']
+[26] text='就是因为'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[27] text='他们注册了空壳公司'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffffff', '#ffde00']
+[28] text='用高薪兼职做诱饵'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffffff', '#ffde00', '#ffffff']
+[29] text='再以培训费的名义实施诈骗'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffffff', '#ffde00', '#ffffff', '#ffde00']
+[30] text='这套操作'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[31] text='在法律上'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[32] text='完全符合诈骗罪的构成要件'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[33] text='刑事立案合情合理合法'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[34] text='真正的风险控制'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[35] text='不是事后补救'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[36] text='而是事前对法律的敬畏'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[37] text='燕律师从事公司风险防控多年'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffde00', '#ffffff', '#ffde00', '#ffffff']
+[38] text='深知企业的免疫力'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[39] text='来自于日常经营决策中'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[40] text='对法律底线的坚守'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[41] text='如果'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[42] text='你的公司也想要稳健发展'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[43] text='请把'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[44] text='打在评论区'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[45] text='时刻提醒自己'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[46] text='走在阳光大道上'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+[47] text='合同陷阱'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#fdff48']
+[48] text='以非法占有为目的'
+    border='' w=0.080 | fs=8.0
+    text_colors: ['#000000']
+[49] text='敬畏法律'
+    border='#000000' w=0.080 | fs=8.0
+    text_colors: ['#ffffff']
+
+=== 颜色汇总 ===
+  #000000
+  #dd0000
+  #fdff48
+  #ffde00
+  #ffffff
+  [[1, 0.9529411792755127, 0.701960802078247], [1, 0.10196078568696976, 0], [1, 0.886274516582489, 0]]

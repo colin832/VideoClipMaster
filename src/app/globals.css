@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 222 47% 11%;
+  }
+
+  body {
+    @apply bg-[#f4f7f9] text-[#252b3a] antialiased selection:bg-blue-100;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+@layer components {
+  /* 阿里云 3.0 风格卡片：清爽、专业 */
+  .pro-card {
+    @apply bg-white border border-[#ebeff5] shadow-[0_2px_8px_rgba(0,0,0,0.04)] rounded-xl overflow-hidden;
+  }
+  
+  /* 高亮输入框：蓝边聚焦 */
+  .pro-input {
+    @apply w-full bg-white border border-[#dcdfe6] rounded-lg px-4 py-3 
+           text-sm text-[#252b3a] placeholder:text-[#c0c4cc] outline-none
+           focus:border-[#006eff] focus:ring-4 focus:ring-[#006eff]/10 
+           transition-all duration-200;
+  }
+
+  /* 阿里云官方蓝按钮 */
+  .pro-button {
+    @apply flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg font-bold 
+           text-sm tracking-wide transition-all duration-200 active:scale-95
+           bg-[#006eff] text-white hover:bg-[#0057cc] hover:shadow-lg hover:shadow-blue-500/20;
+  }
+
+  /* 垂直进度流：专家级线性感 */
+  .step-indicator {
+    @apply relative flex items-start gap-4 pb-12 last:pb-0;
+  }
+
+  .step-dot {
+    @apply w-2.5 h-2.5 rounded-full mt-1.5 shrink-0 transition-all duration-500 border-2 bg-white border-[#dcdfe6];
+  }
+
+  .step-dot-active {
+    @apply border-[#006eff] bg-[#006eff] scale-125 shadow-[0_0_0_4px_rgba(0,110,255,0.1)];
+  }
+
+  .step-dot-completed {
+    @apply border-[#006eff] bg-white text-[#006eff] flex items-center justify-center;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-[#dcdfe6] rounded-full hover:bg-[#c0c4cc];
+}
+
+.animate-pro-fade {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

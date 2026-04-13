@@ -1,0 +1,19 @@
+Draft path exists: True
+Content path exists: True
+Content loaded OK
+Top-level keys: ['new_version', 'duration', 'canvas_config', 'tracks', 'materials']
+Duration: 23800000
+Canvas: {'height': 1920, 'ratio': '9:16', 'width': 1080}
+  video | 视频 | segs=1
+  text | 主字幕 | segs=4
+Materials keys: ['texts', 'audios', 'stickers', 'videos', 'images', 'video_effects', 'transitions', 'material_animations']
+Texts: 4
+First text keys: ['id', 'content', 'font_id', 'font_size', 'font_color', 'border_color', 'border_width', 'shadow', 'shadow_color', 'shadow_alpha', 'shadow_angle', 'shadow_distance', 'shadow_smoothing', 'type', 'text_style', 'font_name', 'bold', 'italic', 'underline', 'strike_through', 'background', 'background_color', 'background_alpha', 'line_spacing', 'align', 'margin_x', 'margin_y', 'text_mode', 'g']
+Content type: <class 'str'>
+Content starts with brace: True
+Parsed OK: text='用人单位未签劳动合同，劳动者可以主张双倍工资赔偿' styles=7
+
+=== TEMPLATE COMPARISON ===
+Template keys: ['new_version', 'duration', 'canvas_config', 'tracks', 'last_modified_platform', 'color_space', 'is_minimal_draft', 'keyframes', 'platform', 'smart_ads_info', 'id', 'render_index_track_mode_on', 'fps', 'version', 'config', 'materials', 'function_assistant_info', 'uneven_animation_template_info', 'time_marks', 'extra_info', 'path']
+Template materials keys: ['audio_fades', 'material_colors', 'sound_channel_mappings', 'material_animations', 'shapes', 'speeds', 'stickers', 'placeholder_infos', 'hsl', 'drafts', 'vocal_separations', 'effects', 'videos', 'video_effects', 'audios', 'canvases', 'loudnesses', 'beats', 'texts']
+Template ERROR: 'name'

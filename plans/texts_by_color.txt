@@ -1,0 +1,11 @@
+Total texts: 49
+
+Unique font colors: 1
+
+Color= (count=49):
+  | border=#000000 w=0.08 | fs=57.33 | shadow=False | '{"text":"诈骗","styles":[{"fill":{"content":{"render'
+  | border=#ffffff w=0 | fs=0 | shadow=False | '{"text":"燕律","styles":[{"fill":{"content":{"render'
+  | border=#000000 w=0.08 | fs=16.76 | shadow=False | '{"text":"合同陷阱坑主播\n已有多名老板落网","styles":[{"fill":{"co'
+  | border= w=0.08 | fs=8 | shadow=False | '{"text":"还想用","styles":[{"fill":{"content":{"rende'
+  | border= w=0.08 | fs=8 | shadow=False | '{"text":"来坑主播吗","styles":[{"fill":{"content":{"ren'
+  ... and 44 more

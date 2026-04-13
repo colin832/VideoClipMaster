@@ -1,0 +1,39 @@
+{
+  "file_size": 1045672,
+  "keys": [
+    "new_version",
+    "duration",
+    "canvas_config",
+    "tracks",
+    "last_modified_platform",
+    "color_space",
+    "is_minimal_draft",
+    "keyframes",
+    "platform",
+    "smart_ads_info",
+    "id",
+    "render_index_track_mode_on",
+    "fps",
+    "version",
+    "config",
+    "materials",
+    "function_assistant_info",
+    "uneven_animation_template_info",
+    "time_marks",
+    "extra_info",
+    "path"
+  ],
+  "track_count": 20,
+  "type_distribution": {
+    "video": 3,
+    "sticker": 7,
+    "text": 5,
+    "audio": 5
+  },
+  "canvas": {
+    "height": 1920,
+    "ratio": "9:16",
+    "width": 1080
+  },
+  "text_styles": []
+}

@@ -1,0 +1,77 @@
+=== 字幕 material (混合色) ===
+  border_color: '#000000'
+  border_width: 0.08
+  caption_template_info: {'resource_id': '', 'path': ''}
+  combo_info: {}
+  content: '{"text":"诈骗","styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[0.86666667461395264,0,0]}}},"font":{
+  current_words: {}
+  font_path: 'C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7244518590332801592/1a9c90e65d4ac34436d90a1b19d
+  font_resource_id: '7244518590332801592'
+  font_size: 57.33043478260869
+  font_source_platform: 1
+  fonts: [{'source_platform': 1, 'path': 'C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/724451859033280
+  id: 'DB480DB5-B6EE-4f2f-AD8D-8E21D88822BC'
+  initial_scale: 1
+  layer_weight: 1
+  line_spacing: 0.02
+  lyrics_template: {'resource_id': '', 'path': ''}
+  shadow_alpha: 0.9
+  shadow_angle: -45
+  shadow_distance: 5
+  shadow_point: {'y': -0.636396103067893, 'x': 0.636396103067893}
+  shadow_smoothing: 0.45
+  text_color: '#FFFFFF'
+  type: 'text'
+  words: {}
+
+=== Text segment ===
+  clip: {'rotation': -18.65255309542093, 'transform': {'y': 0.047835990888383, 'x': 0}, 'flip': {}}
+  enable_adjust: False
+  enable_adjust_mask: False
+  enable_hsl: False
+  enable_lut: False
+  extra_material_refs: ['B19BA6A1-ED8A-44d6-9453-C52420FA78E5', '05E21A36-3CF9-4b9a-AA5A-734F1DAA5263', '05E21A36-3CF9-4b9a-AA5A-734F1DAA5263']
+  id: '4BE2D896-8A7C-4b06-9C29-56B3AC7A4A4D'
+  material_id: 'DB480DB5-B6EE-4f2f-AD8D-8E21D88822BC'
+  render_index: 14305
+  render_timerange: {}
+  responsive_layout: {}
+  source: 'segmentsourcenormal'
+  target_timerange: {'start': 49720000, 'duration': 3880000}
+  track_render_index: 10
+
+=== Video segment ===
+  clip: {'transform': {'y': 0, 'x': 0}, 'flip': {}}
+  enable_adjust_mask: False
+  extra_material_refs: ['1DBFBF63-816C-4b5d-858C-BE05218153BA', '7F989F63-554C-4603-9DC7-2166B11B14C8', 'C0C33A76-1ADA-4f41-9098-378329CDEAAA',
+  hdr_settings: {'mode': 1}
+  id: '39785DDB-797C-4414-8AFD-7507C48C2357'
+  material_id: '67F1F0F2-73DD-46c2-816F-26C2C3E47C48'
+  render_timerange: {}
+  responsive_layout: {}
+  source: 'segmentsourcenormal'
+  source_timerange: {'duration': 40000}
+  target_timerange: {'duration': 40000}
+
+=== Template 顶层字段 ===
+  canvas_config: dict[3]
+  color_space: 0
+  config: dict[6]
+  duration: 74840000
+  extra_info: dict[1]
+  fps: 25
+  function_assistant_info: dict[1]
+  id: 'D29CD5DF-1A2E-4520-B5B7-F7B170C82C64'
+  is_minimal_draft: True
+  keyframes: dict[0]
+  last_modified_platform: dict[7]
+  materials: dict[19]
+  new_version: '140.0.0'
+  path: ''
+  platform: dict[8]
+  render_index_track_mode_on: True
+  smart_ads_info: dict[0]
+  time_marks: dict[2]
+  tracks: list[20]
+  uneven_animation_template_info: dict[0]
+  version: 360000
